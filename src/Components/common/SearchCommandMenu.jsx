@@ -12,6 +12,7 @@ const pageGroups = [
       { label: 'Programming Timeline', path: '/TimeLine' },
       { label: 'Business Timeline', path: '/business-timeline' },
       { label: 'Tech Stack A–Z', path: '/tech-stack' },
+      { label: 'Storage Devices', path: '/storage' },
     ]
   },
   {
@@ -40,6 +41,7 @@ const pageGroups = [
       { label: 'Design Styles', path: '/design-styles' },
       { label: 'UI Elements', path: '/ui-elements' },
       { label: 'Chart Types', path: '/charts' },
+      { label: 'Diagram Types', path: '/diagrams' },
       { label: 'Vibe Explorer', path: '/vibe-explorer' },
     ]
   },

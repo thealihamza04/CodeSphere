@@ -6,6 +6,8 @@ import techStackTerms from './Data/TechStack.js'
 import handleInsultsData from './Data/HandleInsults.json'
 import uiElements from './Data/UIElements.js'
 import chartTypes from './Data/ChartTypes.js'
+import diagramTypes from './Data/DiagramTypes.js'
+import storageDevices from './Data/StorageDevices.js'
 
 const SITE = 'https://codes-sphere.vercel.app'
 
@@ -89,6 +91,40 @@ export const pageJsonLd = {
         position: i + 1,
         name: chart.name,
         description: `${chart.brief} Best for: ${chart.bestFor}.`,
+      })),
+    },
+  },
+  '/diagrams': {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Diagram Types',
+    url: `${SITE}/diagrams`,
+    description: `A visual guide to ${diagramTypes.length} diagram types used to explain concepts, and when to use each.`,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: diagramTypes.length,
+      itemListElement: diagramTypes.map((diagram, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: diagram.name,
+        description: `${diagram.brief} Best for: ${diagram.bestFor}.`,
+      })),
+    },
+  },
+  '/storage': {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Storage Devices',
+    url: `${SITE}/storage`,
+    description: `A visual guide to ${storageDevices.length} storage devices and services, and what each is best for.`,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: storageDevices.length,
+      itemListElement: storageDevices.map((device, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: device.name,
+        description: `${device.brief} Best for: ${device.bestFor}.`,
       })),
     },
   },

@@ -26,6 +26,8 @@ import HandleInsults from "./Components/HandleInsults.jsx";
 import RAGGuide from "./Components/RAGGuide.jsx";
 import UIElements from "./Components/UIElements.jsx";
 import ChartTypes from "./Components/ChartTypes.jsx";
+import DiagramTypes from "./Components/DiagramTypes.jsx";
+import StorageDevices from "./Components/StorageDevices.jsx";
 import NotFound from "./Components/NotFound.jsx";
 import SearchCommand from "./Components/common/SearchCommandMenu.jsx";
 import CopyPage from "./Components/CopyPage.jsx";
@@ -68,6 +70,8 @@ const Layout = () => {
           <Route path='/rag' element={<RAGGuide />} />
           <Route path='/ui-elements' element={<UIElements />} />
           <Route path='/charts' element={<ChartTypes />} />
+          <Route path='/diagrams' element={<DiagramTypes />} />
+          <Route path='/storage' element={<StorageDevices />} />
           <Route path='*' element={<NotFound />} />
         </Routes>
       </main>

@@ -30,6 +30,8 @@ const HandleInsults = lazy(() => import("./Components/HandleInsults.jsx"));
 const RAGGuide = lazy(() => import("./Components/RAGGuide.jsx"));
 const UIElements = lazy(() => import("./Components/UIElements.jsx"));
 const ChartTypes = lazy(() => import("./Components/ChartTypes.jsx"));
+const DiagramTypes = lazy(() => import("./Components/DiagramTypes.jsx"));
+const StorageDevices = lazy(() => import("./Components/StorageDevices.jsx"));
 const NotFound = lazy(() => import("./Components/NotFound.jsx"));
 
 const RouteLoading = () => (
@@ -85,6 +87,8 @@ const Layout = () => {
             <Route path="/rag" element={<RAGGuide />} />
             <Route path="/ui-elements" element={<UIElements />} />
             <Route path="/charts" element={<ChartTypes />} />
+            <Route path="/diagrams" element={<DiagramTypes />} />
+            <Route path="/storage" element={<StorageDevices />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

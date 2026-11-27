@@ -74,6 +74,8 @@ const baseRoutes = [
   '/tech-stack',
   '/ui-elements',
   '/charts',
+  '/diagrams',
+  '/storage',
 ]
 
 const frameworkLangRoutes = frameworkLangs.map(
@@ -168,6 +170,10 @@ const routeMeta = {
     title: 'Tech Stack A–Z: Libraries, Frameworks & Dev Tools — CodeSphere',
     description: 'An A–Z index of 550+ libraries, frameworks and developer tools, each with a one-line summary.',
   },
+  '/storage': {
+    title: 'Storage Devices: HDD, SSD, NAS, SAN, Cloud & More, Explained — CodeSphere',
+    description: 'A visual guide to 22 storage devices and services, from hard drives and NVMe SSDs to NAS, SAN, RAID and cloud storage, with what each is best for.',
+  },
   '/ui-elements': {
     title: 'UI Elements Gallery: Every Common UI Component — CodeSphere',
     description: 'A visual gallery of 57 UI elements, from accordion to tooltip, each with a preview and a one-line explanation.',
@@ -175,6 +181,10 @@ const routeMeta = {
   '/charts': {
     title: 'Chart Types: Every Common Chart & Graph, and When to Use It — CodeSphere',
     description: 'A visual guide to 24 chart and graph types, from line and bar to sankey and candlestick, with when to use each.',
+  },
+  '/diagrams': {
+    title: 'Diagram Types: Diagrams That Explain Concepts, and When to Use Each — CodeSphere',
+    description: 'A visual guide to 25 diagram types, from flowcharts and sequence diagrams to mind maps and fishbone diagrams, with when to use each.',
   },
   '/vibe-explorer': {
     title: 'Vibe Explorer — CodeSphere',
