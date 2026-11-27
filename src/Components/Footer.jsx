@@ -36,6 +36,8 @@ const Footer = () => {
       links: [
         { name: "Design Principles", path: "/design-principles" },
         { name: "Design Styles", path: "/design-styles" },
+        { name: "UI Elements", path: "/ui-elements" },
+        { name: "Chart Types", path: "/charts" },
         { name: "Motion Principles", path: "/motion-design" },
         { name: "Animation Systems", path: "/animations-guide" },
       ],

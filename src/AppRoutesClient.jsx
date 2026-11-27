@@ -28,6 +28,8 @@ const VibeExplorer = lazy(() => import("./Components/VibeExplorer.jsx"));
 const TechStack = lazy(() => import("./Components/TechStack.jsx"));
 const HandleInsults = lazy(() => import("./Components/HandleInsults.jsx"));
 const RAGGuide = lazy(() => import("./Components/RAGGuide.jsx"));
+const UIElements = lazy(() => import("./Components/UIElements.jsx"));
+const ChartTypes = lazy(() => import("./Components/ChartTypes.jsx"));
 const NotFound = lazy(() => import("./Components/NotFound.jsx"));
 
 const RouteLoading = () => (
@@ -81,6 +83,8 @@ const Layout = () => {
             <Route path="/tech-stack" element={<TechStack />} />
             <Route path="/handle-insults" element={<HandleInsults />} />
             <Route path="/rag" element={<RAGGuide />} />
+            <Route path="/ui-elements" element={<UIElements />} />
+            <Route path="/charts" element={<ChartTypes />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

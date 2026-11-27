@@ -4,6 +4,8 @@ import { StaticRouter } from 'react-router-dom/server'
 import AppRoutes from './AppRoutes.jsx'
 import techStackTerms from './Data/TechStack.js'
 import handleInsultsData from './Data/HandleInsults.json'
+import uiElements from './Data/UIElements.js'
+import chartTypes from './Data/ChartTypes.js'
 
 const SITE = 'https://codes-sphere.vercel.app'
 
@@ -53,6 +55,40 @@ export const pageJsonLd = {
         '@type': 'ListItem',
         position: i + 1,
         name: item.term,
+      })),
+    },
+  },
+  '/ui-elements': {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'UI Elements Gallery',
+    url: `${SITE}/ui-elements`,
+    description: `A visual gallery of ${uiElements.length} common UI elements, each with a preview and a one-line explanation.`,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: uiElements.length,
+      itemListElement: uiElements.map((el, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: el.name,
+        description: el.brief,
+      })),
+    },
+  },
+  '/charts': {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Chart Types',
+    url: `${SITE}/charts`,
+    description: `A visual guide to ${chartTypes.length} chart and graph types and when to use each.`,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: chartTypes.length,
+      itemListElement: chartTypes.map((chart, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: chart.name,
+        description: `${chart.brief} Best for: ${chart.bestFor}.`,
       })),
     },
   },

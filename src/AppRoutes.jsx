@@ -24,6 +24,8 @@ import VibeExplorer from "./Components/VibeExplorer.jsx";
 import TechStack from "./Components/TechStack.jsx";
 import HandleInsults from "./Components/HandleInsults.jsx";
 import RAGGuide from "./Components/RAGGuide.jsx";
+import UIElements from "./Components/UIElements.jsx";
+import ChartTypes from "./Components/ChartTypes.jsx";
 import NotFound from "./Components/NotFound.jsx";
 import SearchCommand from "./Components/common/SearchCommandMenu.jsx";
 import CopyPage from "./Components/CopyPage.jsx";
@@ -64,6 +66,8 @@ const Layout = () => {
           <Route path='/tech-stack' element={<TechStack />} />
           <Route path='/handle-insults' element={<HandleInsults />} />
           <Route path='/rag' element={<RAGGuide />} />
+          <Route path='/ui-elements' element={<UIElements />} />
+          <Route path='/charts' element={<ChartTypes />} />
           <Route path='*' element={<NotFound />} />
         </Routes>
       </main>

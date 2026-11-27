@@ -72,6 +72,8 @@ const baseRoutes = [
   '/rag',
   '/vibe-explorer',
   '/tech-stack',
+  '/ui-elements',
+  '/charts',
 ]
 
 const frameworkLangRoutes = frameworkLangs.map(
@@ -165,6 +167,14 @@ const routeMeta = {
   '/tech-stack': {
     title: 'Tech Stack A–Z: Libraries, Frameworks & Dev Tools — CodeSphere',
     description: 'An A–Z index of 550+ libraries, frameworks and developer tools, each with a one-line summary.',
+  },
+  '/ui-elements': {
+    title: 'UI Elements Gallery: Every Common UI Component — CodeSphere',
+    description: 'A visual gallery of 57 UI elements, from accordion to tooltip, each with a preview and a one-line explanation.',
+  },
+  '/charts': {
+    title: 'Chart Types: Every Common Chart & Graph, and When to Use It — CodeSphere',
+    description: 'A visual guide to 24 chart and graph types, from line and bar to sankey and candlestick, with when to use each.',
   },
   '/vibe-explorer': {
     title: 'Vibe Explorer — CodeSphere',

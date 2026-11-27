@@ -38,6 +38,8 @@ const pageGroups = [
       { label: 'Animations Guide', path: '/animations-guide' },
       { label: 'Motion Design', path: '/motion-design' },
       { label: 'Design Styles', path: '/design-styles' },
+      { label: 'UI Elements', path: '/ui-elements' },
+      { label: 'Chart Types', path: '/charts' },
       { label: 'Vibe Explorer', path: '/vibe-explorer' },
     ]
   },
