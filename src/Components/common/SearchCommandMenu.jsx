@@ -14,6 +14,7 @@ const pageGroups = [
       { label: 'Tech Stack A–Z', path: '/tech-stack' },
       { label: 'Storage Devices', path: '/storage' },
       { label: 'Business Software', path: '/business-software' },
+      { label: 'Types of Companies', path: '/company-types' },
     ]
   },
   {

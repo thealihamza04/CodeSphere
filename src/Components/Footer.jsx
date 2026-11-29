@@ -20,6 +20,7 @@ const Footer = () => {
         { name: "Tech Stack A–Z", path: "/tech-stack" },
         { name: "Storage Devices", path: "/storage" },
         { name: "Business Software", path: "/business-software" },
+        { name: "Types of Companies", path: "/company-types" },
         { name: "Business Timeline", path: "/business-timeline" },
       ],
     },

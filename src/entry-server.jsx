@@ -9,6 +9,7 @@ import chartTypes from './Data/ChartTypes.js'
 import diagramTypes from './Data/DiagramTypes.js'
 import storageDevices from './Data/StorageDevices.js'
 import businessSoftware from './Data/BusinessSoftware.js'
+import companyTypes from './Data/CompanyTypes.js'
 
 const SITE = 'https://codes-sphere.vercel.app'
 
@@ -143,6 +144,23 @@ export const pageJsonLd = {
         position: i + 1,
         name: item.name,
         description: `${item.brief} Small companies: ${item.small.join(', ')}. Medium: ${item.medium.join(', ')}. Large: ${item.large.join(', ')}.`,
+      })),
+    },
+  },
+  '/company-types': {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Types of Companies',
+    url: `${SITE}/company-types`,
+    description: `${companyTypes.length} types of companies, with examples and what working at each is like.`,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: companyTypes.length,
+      itemListElement: companyTypes.map((item, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: item.name,
+        description: `${item.brief} Examples: ${item.examples}.`,
       })),
     },
   },

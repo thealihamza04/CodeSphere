@@ -11,6 +11,7 @@ All pages are server-rendered HTML and free to read and cite. Base URL: https://
 - [Tech Stack A–Z](https://codes-sphere.vercel.app/tech-stack): An A–Z index of 550+ libraries, frameworks and developer tools, each with a one-line summary.
 - [Storage Devices](https://codes-sphere.vercel.app/storage): Visual guide to 22 storage devices and services (HDD, SSD, NVMe, NAS, SAN, RAID, tape, cloud object storage and more) with what each is best for.
 - [Business Software](https://codes-sphere.vercel.app/business-software): 38 kinds of software companies run on (CRM, ERP, HRIS, payroll, ITSM, security and more), with the tools small, medium and large companies usually pick.
+- [Types of Companies](https://codes-sphere.vercel.app/company-types): 34 types of companies (MNC, startup, unicorn, Lala company, software house, BPO, private and public limited, NGO and more) with examples and the good and bad of working at each.
 - [History of Programming Languages](https://codes-sphere.vercel.app/TimeLine): Timeline of major programming languages and their origins.
 
 ## Roadmaps

@@ -77,6 +77,7 @@ const baseRoutes = [
   '/diagrams',
   '/storage',
   '/business-software',
+  '/company-types',
 ]
 
 const frameworkLangRoutes = frameworkLangs.map(
@@ -178,6 +179,10 @@ const routeMeta = {
   '/business-software': {
     title: 'Business Software by Company Size: CRM, ERP, HR & More — CodeSphere',
     description: '38 kinds of software companies run on, from CRM and ERP to HR, finance and security, with the tools small, medium and large companies usually pick.',
+  },
+  '/company-types': {
+    title: 'Types of Companies: MNC, Startup, Lala Company, Software House & More — CodeSphere',
+    description: '34 types of companies, from MNCs, startups and unicorns to Lala companies, software houses, BPOs and NGOs, with what working at each is like.',
   },
   '/ui-elements': {
     title: 'UI Elements Gallery: Every Common UI Component — CodeSphere',

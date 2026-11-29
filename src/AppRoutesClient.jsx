@@ -33,6 +33,7 @@ const ChartTypes = lazy(() => import("./Components/ChartTypes.jsx"));
 const DiagramTypes = lazy(() => import("./Components/DiagramTypes.jsx"));
 const StorageDevices = lazy(() => import("./Components/StorageDevices.jsx"));
 const BusinessSoftware = lazy(() => import("./Components/BusinessSoftware.jsx"));
+const CompanyTypes = lazy(() => import("./Components/CompanyTypes.jsx"));
 const NotFound = lazy(() => import("./Components/NotFound.jsx"));
 
 const RouteLoading = () => (
@@ -91,6 +92,7 @@ const Layout = () => {
             <Route path="/diagrams" element={<DiagramTypes />} />
             <Route path="/storage" element={<StorageDevices />} />
             <Route path="/business-software" element={<BusinessSoftware />} />
+            <Route path="/company-types" element={<CompanyTypes />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>
