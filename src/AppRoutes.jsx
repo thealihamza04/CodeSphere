@@ -28,6 +28,7 @@ import UIElements from "./Components/UIElements.jsx";
 import ChartTypes from "./Components/ChartTypes.jsx";
 import DiagramTypes from "./Components/DiagramTypes.jsx";
 import StorageDevices from "./Components/StorageDevices.jsx";
+import BusinessSoftware from "./Components/BusinessSoftware.jsx";
 import NotFound from "./Components/NotFound.jsx";
 import SearchCommand from "./Components/common/SearchCommandMenu.jsx";
 import CopyPage from "./Components/CopyPage.jsx";
@@ -72,6 +73,7 @@ const Layout = () => {
           <Route path='/charts' element={<ChartTypes />} />
           <Route path='/diagrams' element={<DiagramTypes />} />
           <Route path='/storage' element={<StorageDevices />} />
+          <Route path='/business-software' element={<BusinessSoftware />} />
           <Route path='*' element={<NotFound />} />
         </Routes>
       </main>

@@ -58,6 +58,23 @@ const previews = {
       <path d={smooth(s1)} className="fill-none stroke-primary" strokeWidth="2" />
     </Frame>
   ),
+  streamgraph: () => {
+    // Stack the layers around the centre line so the stream swells and narrows
+    const layers = [[4, 22, 34, 14, 8, 26, 6], [3, 8, 16, 30, 22, 10, 4], [2, 14, 6, 10, 26, 18, 5], [2, 6, 12, 20, 8, 14, 3]];
+    const totals = layers[0].map((_, i) => layers.reduce((sum, l) => sum + l[i], 0));
+    let floor = totals.map((t) => 60 - t / 2);
+    const paths = layers.map((layer) => {
+      const top = toPoints(floor, 16, 184);
+      floor = floor.map((y, i) => y + layer[i]);
+      const bottom = toPoints(floor, 16, 184).reverse();
+      return `${smooth(top)} L${smooth(bottom).slice(1)} Z`;
+    });
+    return (
+      <Frame grid={false} axes={false}>
+        {paths.map((d, i) => <path key={i} d={d} className={["fill-primary", "fill-secondary", "fill-accent", "fill-base-content/30"][i]} />)}
+      </Frame>
+    );
+  },
   bar: () => (
     <Frame>
       {bars.map((v, i) => <rect key={i} x={barX(i)} y={105 - v} width="18" height={v} rx="3" className="fill-primary" />)}
@@ -114,6 +131,12 @@ const previews = {
       {shares.map(([a, b], i) => <path key={i} d={arc(100, 60, 48, a, b)} className={`${tones[i]} stroke-base-100`} strokeWidth="2" />)}
     </Frame>
   ),
+  doughnut: () => (
+    <Frame grid={false} axes={false}>
+      {shares.map(([a, b], i) => <path key={i} d={arc(100, 60, 48, a, b, 28)} className={`${tones[i]} stroke-base-100`} strokeWidth="2" />)}
+      <text x="100" y="60" textAnchor="middle" dominantBaseline="central" className="fill-base-content text-[13px] font-bold">1.2k</text>
+    </Frame>
+  ),
   "radial-bar": () => (
     <Frame grid={false} axes={false}>
       {[[50, 300], [40, 230], [30, 160]].map(([r, end], i) => (
@@ -137,6 +160,38 @@ const previews = {
       {shares.map(([a, b], i) => <path key={i} d={arc(100, 60, 30, a, b, 12)} className={`${tones[i]} stroke-base-100`} strokeWidth="2" />)}
       {[[0, 80], [80, 140], [140, 200], [200, 240], [240, 290], [290, 310], [310, 360]].map(([a, b], i) => (
         <path key={i} d={arc(100, 60, 50, a, b, 32)} className={`${tones[[0, 0, 1, 1, 2, 2, 3][i]]} opacity-60 stroke-base-100`} strokeWidth="2" />
+      ))}
+    </Frame>
+  ),
+  dendrogram: () => {
+    // Each merge joins two nodes at a height; leaves sit on the baseline
+    const leafX = [24, 44, 64, 84, 116, 136, 156, 176];
+    const nodes = leafX.map((x) => [x, 105]);
+    const merges = [[0, 1, 82], [2, 3, 88], [4, 5, 76], [6, 7, 90], [8, 9, 58], [10, 11, 50], [12, 13, 20]];
+    const links = merges.map(([a, b, h]) => {
+      const [x1, y1] = nodes[a];
+      const [x2, y2] = nodes[b];
+      nodes.push([(x1 + x2) / 2, h]);
+      return `M${x1},${y1} V${h} H${x2} V${y2}`;
+    });
+    return (
+      <Frame grid={false}>
+        {links.map((d, i) => (
+          <path key={i} d={d} className={`fill-none ${i === 6 ? "stroke-base-content/50" : i % 2 || i === 5 ? "stroke-secondary" : "stroke-primary"}`} strokeWidth="2" />
+        ))}
+      </Frame>
+    );
+  },
+  "circle-packing": () => (
+    <Frame grid={false} axes={false}>
+      <circle cx="100" cy="60" r="54" className="fill-primary/15 stroke-primary/40" />
+      <circle cx="76" cy="58" r="27" className="fill-primary/25" />
+      <circle cx="128" cy="60" r="24" className="fill-secondary/25" />
+      <circle cx="100" cy="100" r="11" className="fill-accent/40" />
+      <circle cx="102" cy="22" r="10" className="fill-accent/40" />
+      {[[66, 48, 12, "fill-primary"], [88, 50, 8, "fill-primary/70"], [70, 72, 9, "fill-primary/60"], [90, 70, 6, "fill-primary/40"],
+        [124, 48, 11, "fill-secondary"], [140, 66, 9, "fill-secondary/70"], [120, 70, 8, "fill-secondary/50"]].map(([cx, cy, r, c], i) => (
+        <circle key={i} cx={cx} cy={cy} r={r} className={c} />
       ))}
     </Frame>
   ),

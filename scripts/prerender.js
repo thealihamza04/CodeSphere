@@ -76,6 +76,7 @@ const baseRoutes = [
   '/charts',
   '/diagrams',
   '/storage',
+  '/business-software',
 ]
 
 const frameworkLangRoutes = frameworkLangs.map(
@@ -174,13 +175,17 @@ const routeMeta = {
     title: 'Storage Devices: HDD, SSD, NAS, SAN, Cloud & More, Explained — CodeSphere',
     description: 'A visual guide to 22 storage devices and services, from hard drives and NVMe SSDs to NAS, SAN, RAID and cloud storage, with what each is best for.',
   },
+  '/business-software': {
+    title: 'Business Software by Company Size: CRM, ERP, HR & More — CodeSphere',
+    description: '38 kinds of software companies run on, from CRM and ERP to HR, finance and security, with the tools small, medium and large companies usually pick.',
+  },
   '/ui-elements': {
     title: 'UI Elements Gallery: Every Common UI Component — CodeSphere',
     description: 'A visual gallery of 57 UI elements, from accordion to tooltip, each with a preview and a one-line explanation.',
   },
   '/charts': {
     title: 'Chart Types: Every Common Chart & Graph, and When to Use It — CodeSphere',
-    description: 'A visual guide to 24 chart and graph types, from line and bar to sankey and candlestick, with when to use each.',
+    description: 'A visual guide to 28 chart and graph types, from line and bar to sankey and candlestick, with when to use each.',
   },
   '/diagrams': {
     title: 'Diagram Types: Diagrams That Explain Concepts, and When to Use Each — CodeSphere',

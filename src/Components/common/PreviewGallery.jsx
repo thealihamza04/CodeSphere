@@ -32,7 +32,7 @@ const PreviewGallery = ({ items, categories, renderPreview, title, intro, seoCon
         </div>
 
         <div className="flex flex-col gap-3 mb-8 md:flex-row md:items-center md:justify-between">
-          <label className="flex items-center gap-2 px-3 py-2 border rounded-full md:w-72 border-base-300 bg-base-200/40">
+          <label className="flex items-center gap-2 px-3 py-2 border rounded-full md:w-72 border-base-content/15 bg-base-200/40">
             <LuSearch className="size-4 text-base-content/50" />
             <input
               type="text"
@@ -51,7 +51,7 @@ const PreviewGallery = ({ items, categories, renderPreview, title, intro, seoCon
                 onClick={() => setCategory(c)}
                 className={`px-3 py-1.5 text-xs font-semibold rounded-full border ${category === c
                   ? "border-primary bg-primary text-primary-content"
-                  : "border-base-300 text-base-content/80 hover:border-base-content/40"
+                  : "border-base-content/15 text-base-content/80 hover:border-base-content/40"
                   }`}
               >
                 {c}
@@ -65,9 +65,9 @@ const PreviewGallery = ({ items, categories, renderPreview, title, intro, seoCon
         ) : (
           <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {visible.map((item) => (
-              <li key={item.slug} className="overflow-hidden border rounded-2xl border-base-300 bg-base-100">
+              <li key={item.slug} className="overflow-hidden border rounded-2xl border-base-content/15 bg-base-100">
                 <div
-                  className="flex items-center justify-center h-44 p-4 overflow-hidden border-b pointer-events-none select-none bg-base-200/60 border-base-300 text-base-content"
+                  className="flex items-center justify-center h-44 p-4 overflow-hidden border-b pointer-events-none select-none bg-base-200/60 border-base-content/15 text-base-content"
                   aria-hidden="true"
                   inert=""
                 >

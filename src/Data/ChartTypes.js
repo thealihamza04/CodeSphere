@@ -3,15 +3,19 @@
 const raw = `
 line|Line Chart|Trend|Points joined by a line to show how a value changes.|Trends over time
 area|Area Chart|Trend|A line chart with the space below it filled.|Volume or totals over time
+streamgraph|Streamgraph|Trend|Stacked areas that flow around a centre line instead of a baseline.|How the mix of many categories shifts over time
 bar|Bar Chart|Comparison|Vertical bars whose heights compare values.|Comparing categories
 lollipop|Lollipop Chart|Comparison|A thin line topped with a dot, a lighter bar chart.|Comparing many categories cleanly
 dumbbell|Dumbbell Chart|Comparison|Two dots joined by a line for each category.|Before vs after, or gaps between two values
 bullet|Bullet Chart|Comparison|A bar measured against a target marker and ranges.|Progress toward a goal
 radar|Radar Chart|Comparison|Values plotted on spokes from a center point.|Comparing several attributes at once
 pie|Pie Chart|Part-to-whole|A circle split into slices by share.|A few parts of one whole
+doughnut|Doughnut Chart|Part-to-whole|A pie chart with a hole in the middle, often holding the total.|A few parts of one whole, with a headline number
 radial-bar|Radial Bar Chart|Part-to-whole|Bars bent into rings around a center.|Progress of a few items
 treemap|Treemap|Hierarchy|Nested rectangles sized by value.|Large hierarchies, like disk usage
 sunburst|Sunburst Chart|Hierarchy|Rings of slices showing levels of a hierarchy.|Multi-level breakdowns
+dendrogram|Dendrogram|Hierarchy|A tree whose branch heights show how similar items are.|Clustering results and family trees
+circle-packing|Circular Packing|Hierarchy|Circles nested inside circles, sized by value.|Groups within groups at a glance
 waffle|Waffle Chart|Part-to-whole|A grid of squares coloured by share.|Percentages that are easy to count
 histogram|Histogram|Distribution|Bars that count how many values fall in each range.|Shape of a distribution
 box-plot|Box Plot|Distribution|Shows median, quartiles and outliers.|Comparing spreads between groups

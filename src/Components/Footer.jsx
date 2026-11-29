@@ -19,6 +19,7 @@ const Footer = () => {
         { name: "Language Timeline", path: "/TimeLine" },
         { name: "Tech Stack A–Z", path: "/tech-stack" },
         { name: "Storage Devices", path: "/storage" },
+        { name: "Business Software", path: "/business-software" },
         { name: "Business Timeline", path: "/business-timeline" },
       ],
     },

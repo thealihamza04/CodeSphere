@@ -13,6 +13,7 @@ const pageGroups = [
       { label: 'Business Timeline', path: '/business-timeline' },
       { label: 'Tech Stack A–Z', path: '/tech-stack' },
       { label: 'Storage Devices', path: '/storage' },
+      { label: 'Business Software', path: '/business-software' },
     ]
   },
   {

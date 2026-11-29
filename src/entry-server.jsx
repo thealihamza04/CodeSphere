@@ -8,6 +8,7 @@ import uiElements from './Data/UIElements.js'
 import chartTypes from './Data/ChartTypes.js'
 import diagramTypes from './Data/DiagramTypes.js'
 import storageDevices from './Data/StorageDevices.js'
+import businessSoftware from './Data/BusinessSoftware.js'
 
 const SITE = 'https://codes-sphere.vercel.app'
 
@@ -125,6 +126,23 @@ export const pageJsonLd = {
         position: i + 1,
         name: device.name,
         description: `${device.brief} Best for: ${device.bestFor}.`,
+      })),
+    },
+  },
+  '/business-software': {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Business Software',
+    url: `${SITE}/business-software`,
+    description: `${businessSoftware.length} kinds of software companies run on, with common tools by company size.`,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: businessSoftware.length,
+      itemListElement: businessSoftware.map((item, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: item.name,
+        description: `${item.brief} Small companies: ${item.small.join(', ')}. Medium: ${item.medium.join(', ')}. Large: ${item.large.join(', ')}.`,
       })),
     },
   },
