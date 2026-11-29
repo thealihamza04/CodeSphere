@@ -360,6 +360,27 @@ const previews = {
       </Frame>
     );
   },
+  spider: () => {
+    // Legs at even angles around the centre; the side legs split into smaller detail legs
+    const legs = [30, 90, 150, 210, 270, 330].map((deg) => onEllipse(100, 60, 64, 38, deg));
+    const subs = [[[162, 60], [[188, 42], [188, 78]]], [[38, 60], [[12, 42], [12, 78]]]];
+    const legTones = ["primary", "secondary", "primary", "secondary", "primary", "secondary"];
+    return (
+      <Frame>
+        {subs.map(([[x1, y1], ends]) => ends.map(([x2, y2], j) => <Line key={`${x1}${j}`} d={`M${x1},${y1} L${x2},${y2}`} />))}
+        {legs.map(([x, y], i) => <Line key={i} d={`M100,60 L${x},${y}`} />)}
+        {subs.map(([, ends]) => ends.map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r="4.5" className={tones.muted} strokeWidth="1.25" />))}
+        {legs.map(([x, y], i) => (
+          <g key={i}>
+            <circle cx={x} cy={y} r="9" className="fill-base-100" />
+            <circle cx={x} cy={y} r="9" className={tones[legTones[i]]} strokeWidth="1.25" />
+          </g>
+        ))}
+        <ellipse cx="100" cy="60" rx="22" ry="13" className="fill-accent stroke-accent" />
+        <Bar x={89} y={58.5} w={22} tone="fill-accent-content/70" />
+      </Frame>
+    );
+  },
   "concept-map": () => {
     const links = [[[40, 22], [100, 60]], [[100, 60], [160, 22]], [[100, 60], [44, 98]], [[100, 60], [156, 98]], [[160, 22], [156, 98]]];
     return (

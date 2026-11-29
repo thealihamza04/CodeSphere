@@ -189,7 +189,7 @@ const routeMeta = {
   },
   '/diagrams': {
     title: 'Diagram Types: Diagrams That Explain Concepts, and When to Use Each — CodeSphere',
-    description: 'A visual guide to 25 diagram types, from flowcharts and sequence diagrams to mind maps and fishbone diagrams, with when to use each.',
+    description: 'A visual guide to 26 diagram types, from flowcharts and sequence diagrams to mind maps and fishbone diagrams, with when to use each.',
   },
   '/vibe-explorer': {
     title: 'Vibe Explorer — CodeSphere',

@@ -15,6 +15,7 @@ network|Network Diagram|Software|Devices and the links between them.|Infrastruct
 er|ER Diagram|Data|Entities, their fields and how they relate.|Designing database schemas
 dfd|Data Flow Diagram|Data|How data moves between sources, processes and stores.|Tracing where data comes from and goes
 mind-map|Mind Map|Thinking|Ideas branching out from one central topic.|Brainstorming and note-taking
+spider|Spider Diagram|Thinking|Straight legs radiating from a central idea, with smaller legs for details.|Breaking one topic into its parts and sub-parts
 concept-map|Concept Map|Thinking|Ideas joined by labelled links that say how they relate.|Showing how concepts connect
 venn|Venn Diagram|Thinking|Overlapping circles showing what groups share.|Comparing overlap between sets
 iceberg|Iceberg Diagram|Thinking|What is visible above the surface versus what is hidden below.|Root causes and hidden complexity

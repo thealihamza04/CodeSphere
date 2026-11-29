@@ -33,7 +33,7 @@ All pages are server-rendered HTML and free to read and cite. Base URL: https://
 
 - [UI Elements Gallery](https://codes-sphere.vercel.app/ui-elements): Visual gallery of 57 common UI elements (accordion to tooltip), each with a preview and a one-line explanation.
 - [Chart Types](https://codes-sphere.vercel.app/charts): Visual guide to 28 chart and graph types (line, streamgraph, bar, pie, doughnut, dendrogram, circular packing, scatter, heatmap, sankey, candlestick and more) with when to use each.
-- [Diagram Types](https://codes-sphere.vercel.app/diagrams): Visual guide to 25 diagram types used to explain concepts (flowchart, sequence, ER, mind map, Venn, fishbone, SWOT and more) with when to use each.
+- [Diagram Types](https://codes-sphere.vercel.app/diagrams): Visual guide to 26 diagram types used to explain concepts (flowchart, sequence, ER, mind map, Venn, fishbone, SWOT and more) with when to use each.
 - [Design Styles Guide](https://codes-sphere.vercel.app/design-styles): Explore modern design styles and their practical use cases.
 - [Motion Design Guide](https://codes-sphere.vercel.app/motion-design): Motion design principles, techniques, and implementation ideas.
 - [Animations Guide](https://codes-sphere.vercel.app/animations-guide): Practical guide to UI and web animations for developers.

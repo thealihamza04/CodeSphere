@@ -3,6 +3,7 @@ import PropTypes from "prop-types";
 import { LuSearch } from "react-icons/lu";
 import terms, { sortKey } from "../Data/TechStack.js";
 import useSEO from "./Hooks/useSEO";
+import WordChain from "./TechStack/WordChain.jsx";
 
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 const PAGE_URL = "https://codes-sphere.vercel.app/tech-stack";
@@ -161,6 +162,8 @@ const TechStack = () => {
           ))}
         </ol>
       </div>
+
+      <WordChain terms={terms} />
     </div>
   );
 };
