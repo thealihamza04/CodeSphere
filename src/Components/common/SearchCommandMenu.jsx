@@ -15,6 +15,7 @@ const pageGroups = [
       { label: 'Storage Devices', path: '/storage' },
       { label: 'Business Software', path: '/business-software' },
       { label: 'Types of Companies', path: '/company-types' },
+      { label: 'Preconstruction Software', path: '/preconstruction-software' },
     ]
   },
   {

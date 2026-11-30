@@ -21,6 +21,7 @@ const Footer = () => {
         { name: "Storage Devices", path: "/storage" },
         { name: "Business Software", path: "/business-software" },
         { name: "Types of Companies", path: "/company-types" },
+        { name: "Preconstruction Software", path: "/preconstruction-software" },
         { name: "Business Timeline", path: "/business-timeline" },
       ],
     },

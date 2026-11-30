@@ -12,6 +12,7 @@ All pages are server-rendered HTML and free to read and cite. Base URL: https://
 - [Storage Devices](https://codes-sphere.vercel.app/storage): Visual guide to 22 storage devices and services (HDD, SSD, NVMe, NAS, SAN, RAID, tape, cloud object storage and more) with what each is best for.
 - [Business Software](https://codes-sphere.vercel.app/business-software): 38 kinds of software companies run on (CRM, ERP, HRIS, payroll, ITSM, security and more), with the tools small, medium and large companies usually pick.
 - [Types of Companies](https://codes-sphere.vercel.app/company-types): 34 types of companies (MNC, startup, unicorn, Lala company, software house, BPO, private and public limited, NGO and more) with examples and the good and bad of working at each.
+- [Preconstruction Software](https://codes-sphere.vercel.app/preconstruction-software): Software used in construction preconstruction across 28 categories (BIM, quantity takeoff, cost estimating, scheduling, 4D, bid management, prequalification and site analysis), with who uses each.
 - [History of Programming Languages](https://codes-sphere.vercel.app/TimeLine): Timeline of major programming languages and their origins.
 
 ## Roadmaps

@@ -78,6 +78,7 @@ const baseRoutes = [
   '/storage',
   '/business-software',
   '/company-types',
+  '/preconstruction-software',
 ]
 
 const frameworkLangRoutes = frameworkLangs.map(
@@ -183,6 +184,10 @@ const routeMeta = {
   '/company-types': {
     title: 'Types of Companies: MNC, Startup, Lala Company, Software House & More — CodeSphere',
     description: '34 types of companies, from MNCs, startups and unicorns to Lala companies, software houses, BPOs and NGOs, with what working at each is like.',
+  },
+  '/preconstruction-software': {
+    title: 'Preconstruction Software: Estimating, Takeoff, BIM & Scheduling Tools — CodeSphere',
+    description: 'Software used in construction preconstruction across 28 categories, from Revit and Bluebeam to Primavera P6, Sage Estimating and BuildingConnected, with who uses each.',
   },
   '/ui-elements': {
     title: 'UI Elements Gallery: Every Common UI Component — CodeSphere',

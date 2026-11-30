@@ -10,6 +10,7 @@ import diagramTypes from './Data/DiagramTypes.js'
 import storageDevices from './Data/StorageDevices.js'
 import businessSoftware from './Data/BusinessSoftware.js'
 import companyTypes from './Data/CompanyTypes.js'
+import preconSoftware from './Data/PreconstructionSoftware.js'
 
 const SITE = 'https://codes-sphere.vercel.app'
 
@@ -161,6 +162,23 @@ export const pageJsonLd = {
         position: i + 1,
         name: item.name,
         description: `${item.brief} Examples: ${item.examples}.`,
+      })),
+    },
+  },
+  '/preconstruction-software': {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Preconstruction Software',
+    url: `${SITE}/preconstruction-software`,
+    description: `Software used in construction preconstruction across ${preconSoftware.length} categories.`,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: preconSoftware.length,
+      itemListElement: preconSoftware.map((item, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: item.name,
+        description: `${item.brief} Tools: ${item.tools.join(', ')}.`,
       })),
     },
   },
