@@ -35,6 +35,7 @@ const StorageDevices = lazy(() => import("./Components/StorageDevices.jsx"));
 const BusinessSoftware = lazy(() => import("./Components/BusinessSoftware.jsx"));
 const CompanyTypes = lazy(() => import("./Components/CompanyTypes.jsx"));
 const PreconstructionSoftware = lazy(() => import("./Components/PreconstructionSoftware.jsx"));
+const CloudPlatforms = lazy(() => import("./Components/CloudPlatforms.jsx"));
 const NotFound = lazy(() => import("./Components/NotFound.jsx"));
 
 const RouteLoading = () => (
@@ -95,6 +96,7 @@ const Layout = () => {
             <Route path="/business-software" element={<BusinessSoftware />} />
             <Route path="/company-types" element={<CompanyTypes />} />
             <Route path="/preconstruction-software" element={<PreconstructionSoftware />} />
+            <Route path="/cloud-platforms" element={<CloudPlatforms />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

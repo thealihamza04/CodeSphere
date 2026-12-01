@@ -11,6 +11,7 @@ import storageDevices from './Data/StorageDevices.js'
 import businessSoftware from './Data/BusinessSoftware.js'
 import companyTypes from './Data/CompanyTypes.js'
 import preconSoftware from './Data/PreconstructionSoftware.js'
+import cloudPlatforms from './Data/CloudPlatforms.js'
 
 const SITE = 'https://codes-sphere.vercel.app'
 
@@ -179,6 +180,23 @@ export const pageJsonLd = {
         position: i + 1,
         name: item.name,
         description: `${item.brief} Tools: ${item.tools.join(', ')}.`,
+      })),
+    },
+  },
+  '/cloud-platforms': {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Cloud Platforms',
+    url: `${SITE}/cloud-platforms`,
+    description: `${cloudPlatforms.length} cloud platforms and what each is best for.`,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: cloudPlatforms.length,
+      itemListElement: cloudPlatforms.map((item, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: item.name,
+        description: `${item.brief} Best for: ${item.bestFor}.`,
       })),
     },
   },

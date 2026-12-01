@@ -79,6 +79,7 @@ const baseRoutes = [
   '/business-software',
   '/company-types',
   '/preconstruction-software',
+  '/cloud-platforms',
 ]
 
 const frameworkLangRoutes = frameworkLangs.map(
@@ -188,6 +189,10 @@ const routeMeta = {
   '/preconstruction-software': {
     title: 'Preconstruction Software: Estimating, Takeoff, BIM & Scheduling Tools — CodeSphere',
     description: 'Software used in construction preconstruction across 28 categories, from Revit and Bluebeam to Primavera P6, Sage Estimating and BuildingConnected, with who uses each.',
+  },
+  '/cloud-platforms': {
+    title: 'Cloud Platforms List: AWS, Azure, Google Cloud, Vercel, GPU Clouds & More — CodeSphere',
+    description: '62 cloud platforms, from AWS, Azure and Google Cloud to DigitalOcean, Hetzner, Vercel, Supabase and GPU clouds like CoreWeave, with what each is best for.',
   },
   '/ui-elements': {
     title: 'UI Elements Gallery: Every Common UI Component — CodeSphere',

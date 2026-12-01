@@ -31,6 +31,7 @@ import StorageDevices from "./Components/StorageDevices.jsx";
 import BusinessSoftware from "./Components/BusinessSoftware.jsx";
 import CompanyTypes from "./Components/CompanyTypes.jsx";
 import PreconstructionSoftware from "./Components/PreconstructionSoftware.jsx";
+import CloudPlatforms from "./Components/CloudPlatforms.jsx";
 import NotFound from "./Components/NotFound.jsx";
 import SearchCommand from "./Components/common/SearchCommandMenu.jsx";
 import CopyPage from "./Components/CopyPage.jsx";
@@ -78,6 +79,7 @@ const Layout = () => {
           <Route path='/business-software' element={<BusinessSoftware />} />
           <Route path='/company-types' element={<CompanyTypes />} />
           <Route path='/preconstruction-software' element={<PreconstructionSoftware />} />
+          <Route path='/cloud-platforms' element={<CloudPlatforms />} />
           <Route path='*' element={<NotFound />} />
         </Routes>
       </main>
